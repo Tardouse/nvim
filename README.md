@@ -2,6 +2,7 @@
 This repo is my neovim config.
 
 ## dependencies
+- Neovim 0.12.3+
 - pynvim
 - tree-sitter:
     - treesitter-cli:
