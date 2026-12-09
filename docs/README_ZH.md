@@ -122,3 +122,7 @@ Mason 会安装 Bash、Biome、Lua、JSON、HTML、Docker、Ansible、LaTeX、YA
 - `:Mason` 查看语言服务器和调试适配器的安装状态，`:checkhealth vim.lsp` 查看启用的服务配置和运行中的客户端。
 - `:TSUpdate` 更新已安装的解析器，`:ConformInfo` 查看当前缓冲区使用的格式化器和缺失的命令。
 - `:checkhealth` 检查 Neovim 环境。代码片段无法使用时，可用 `:checkhealth vim.provider` 检查 Python provider。
+
+<p align="center">
+  <img src="https://drive.little-shu.com/d/imgs/Tardouse.png" alt="Tardouse logo" width="160">
+</p>

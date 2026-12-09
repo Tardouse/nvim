@@ -124,5 +124,5 @@ Some entries in the keymap reference are older. The table above shows the curren
 - Use `:checkhealth` to check the Neovim environment. For snippet issues, use `:checkhealth vim.provider` to check the Python provider.
 
 <p align="center">
-  <img src="docs/Tardouse.png" alt="Tardouse logo" width="160">
+  <img src="https://drive.little-shu.com/d/imgs/Tardouse.png" alt="Tardouse logo" width="160">
 </p>
